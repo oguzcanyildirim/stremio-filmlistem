@@ -45,6 +45,16 @@
    "type": "series",
    "id": "cinayet-dizi",
    "name": "Cinayet çözme dizileri"
+  },
+  {
+   "type": "movie",
+   "id": "groundhog",
+   "name": "Groundhog Day tadında"
+  },
+  {
+   "type": "series",
+   "id": "keyifli-dizi",
+   "name": "Keyifli diziler"
   }
  ]
 }

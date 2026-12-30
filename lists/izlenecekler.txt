@@ -8,7 +8,6 @@ Apollo 13 (1995) 7.7  | tt0112384
 Hidden Figures (2016) 7.8  | tt4846340
 First Man (2018) 7.3  | tt1213641
 The Right Stuff (1983) 7.8  | tt0086197
-Groundhog Day (1993) 8.0  | tt0107048
 About Time (2013) 7.8  | tt2194499
 Edge of Tomorrow (2014) 7.9  | tt1631867
 Palm Springs (2020) 7.4  | tt9484998
@@ -129,3 +128,23 @@ Death in Paradise (2011) 7.8  [dizi]  | tt1888075
 Midsomer Murders (1997) 7.9  [dizi]  | tt0118401
 Father Brown (2013) 7.8  [dizi]  | tt2215842
 Poker Face (2023) 7.7  [dizi]  | tt14269590
+
+# == groundhog: Groundhog Day tadında ==
+Stranger Than Fiction (2006) 7.5  | tt0420223
+Eternal Sunshine of the Spotless Mind (2004) 8.3  | tt0338013
+Big Fish (2003) 7.9  | tt0319061
+Defending Your Life (1991) 7.2  | tt0101698
+What About Bob? (1991) 7.0  | tt0103241
+Being John Malkovich (1999) 7.7  | tt0120601
+Pleasantville (1998) 7.5  | tt0120789
+Lost in Translation (2003) 7.7  | tt0335266
+Midnight Run (1988) 7.5  | tt0095631
+Planes, Trains & Automobiles (1987) 7.6  | tt0093748
+Tootsie (1982) 7.4  | tt0084805
+
+# == keyifli-dizi: Keyifli diziler ==
+Russian Doll (2019) 7.7  [dizi]  | tt7520794
+The Good Place (2016) 8.2  [dizi]  | tt4955642
+Dead Like Me (2003) 8.1  [dizi]  | tt0348913
+Ted Lasso (2020) 8.7  [dizi]  | tt10986410
+Schitt's Creek (2015) 8.5  [dizi]  | tt3526078

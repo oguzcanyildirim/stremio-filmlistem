@@ -109,3 +109,4 @@ The Lord of the Rings: The Rings of Power (2022) 6.8  [dizi]  | tt7631058
 Tenzing (2026) 7.7  | tt6262770
 Event Horizon (1997) 6.6  | tt0119081
 No Country for Old Men (2007) 8.2  | tt0477348
+Groundhog Day (1993) 8.0  | tt0107048

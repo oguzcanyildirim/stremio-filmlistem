@@ -1,0 +1,44 @@
+{
+ "metas": [
+  {
+   "id": "tt7520794",
+   "type": "series",
+   "name": "Russian Doll",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt7520794.jpg",
+   "releaseInfo": "2019",
+   "imdbRating": "7.7"
+  },
+  {
+   "id": "tt4955642",
+   "type": "series",
+   "name": "The Good Place",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4955642.jpg",
+   "releaseInfo": "2016",
+   "imdbRating": "8.2"
+  },
+  {
+   "id": "tt0348913",
+   "type": "series",
+   "name": "Dead Like Me",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0348913.jpg",
+   "releaseInfo": "2003",
+   "imdbRating": "8.1"
+  },
+  {
+   "id": "tt10986410",
+   "type": "series",
+   "name": "Ted Lasso",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt10986410.jpg",
+   "releaseInfo": "2020",
+   "imdbRating": "8.7"
+  },
+  {
+   "id": "tt3526078",
+   "type": "series",
+   "name": "Schitt's Creek",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt3526078.jpg",
+   "releaseInfo": "2015",
+   "imdbRating": "8.5"
+  }
+ ]
+}

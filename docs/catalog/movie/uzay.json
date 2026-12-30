@@ -33,14 +33,6 @@
    "imdbRating": "7.8"
   },
   {
-   "id": "tt0107048",
-   "type": "movie",
-   "name": "Groundhog Day",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0107048.jpg",
-   "releaseInfo": "1993",
-   "imdbRating": "8.0"
-  },
-  {
    "id": "tt2194499",
    "type": "movie",
    "name": "About Time",
