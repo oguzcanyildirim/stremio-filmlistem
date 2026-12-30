@@ -33,36 +33,12 @@
    "imdbRating": "7.8"
   },
   {
-   "id": "tt2194499",
-   "type": "movie",
-   "name": "About Time",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2194499.jpg",
-   "releaseInfo": "2013",
-   "imdbRating": "7.8"
-  },
-  {
    "id": "tt1631867",
    "type": "movie",
    "name": "Edge of Tomorrow",
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1631867.jpg",
    "releaseInfo": "2014",
    "imdbRating": "7.9"
-  },
-  {
-   "id": "tt9484998",
-   "type": "movie",
-   "name": "Palm Springs",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9484998.jpg",
-   "releaseInfo": "2020",
-   "imdbRating": "7.4"
-  },
-  {
-   "id": "tt1605783",
-   "type": "movie",
-   "name": "Midnight in Paris",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1605783.jpg",
-   "releaseInfo": "2011",
-   "imdbRating": "7.6"
   }
  ]
 }

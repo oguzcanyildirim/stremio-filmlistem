@@ -23,14 +23,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0109040.jpg",
    "releaseInfo": "1994",
    "imdbRating": "6.9"
-  },
-  {
-   "id": "tt0343660",
-   "type": "movie",
-   "name": "50 First Dates",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0343660.jpg",
-   "releaseInfo": "2004",
-   "imdbRating": "6.8"
   }
  ]
 }

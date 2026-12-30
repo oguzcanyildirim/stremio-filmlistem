@@ -76,7 +76,7 @@ def main():
             total += len(metas)
     manifest = {
         "id": "io.github.oguzcanyildirim.filmlistem",
-        "version": "1.2.0",
+        "version": "1.2.1",
         "name": "Film Listem",
         "description": "Kişisel izleme listesi: uzay, zaman yolculuğu, fantastik, savaş, destan, komedi ve cinayet çözme.",
         "resources": ["catalog"],
