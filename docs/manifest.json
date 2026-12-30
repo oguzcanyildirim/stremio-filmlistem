@@ -1,0 +1,50 @@
+{
+ "id": "io.github.oguzcanyildirim.filmlistem",
+ "version": "1.0.0",
+ "name": "Film Listem",
+ "description": "Kişisel izleme listesi: uzay, zaman yolculuğu, fantastik, savaş, destan, komedi ve cinayet çözme.",
+ "resources": [
+  "catalog"
+ ],
+ "types": [
+  "movie",
+  "series"
+ ],
+ "catalogs": [
+  {
+   "type": "movie",
+   "id": "uzay",
+   "name": "Uzay ve zaman yolculuğu"
+  },
+  {
+   "type": "movie",
+   "id": "savas",
+   "name": "Savaş ve tarih"
+  },
+  {
+   "type": "movie",
+   "id": "destan",
+   "name": "Destan ve macera"
+  },
+  {
+   "type": "movie",
+   "id": "komedi",
+   "name": "Keyifli komediler"
+  },
+  {
+   "type": "movie",
+   "id": "yesman",
+   "name": "Yes Man tadında"
+  },
+  {
+   "type": "movie",
+   "id": "cinayet",
+   "name": "Cinayet çözme"
+  },
+  {
+   "type": "series",
+   "id": "cinayet-dizi",
+   "name": "Cinayet çözme dizileri"
+  }
+ ]
+}

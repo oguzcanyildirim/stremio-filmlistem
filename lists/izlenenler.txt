@@ -1,0 +1,101 @@
+# İZLENENLER
+Interstellar (2014) 8.7  | tt0816692
+The Martian (2015) 8.0  | tt3659388
+Gravity (2013) 7.7  | tt1454468
+Arrival (2016) 7.9  | tt2543164
+2001: A Space Odyssey (1968) 8.3  | tt0062622
+Contact (1997) 7.5  | tt0118884
+Dune (2021) 8.0  | tt1160419
+Dune: Part Two (2024) 8.4  | tt15239678
+Moon (2009) 7.8  | tt1182345
+Star Trek (2009) 7.9  | tt0796366
+Guardians of the Galaxy (2014) 8.0  | tt2015381
+Guardians of the Galaxy Vol. 3 (2023) 7.9  | tt6791350
+WALL·E (2008) 8.4  | tt0910970
+Avatar (2009) 7.9  | tt0499549
+Project Hail Mary (2026) 8.2  | tt12042730
+Back to the Future (1985) 8.5  | tt0088763
+Back to the Future Part II (1989) 7.8  | tt0096874
+Back to the Future Part III (1990) 7.5  | tt0099088
+Looper (2012) 7.4  | tt1276104
+Predestination (2014) 7.4  | tt2397535
+Tenet (2020) 7.3  | tt6723592
+The Terminator (1984) 8.1  | tt0088247
+Terminator 2: Judgment Day (1991) 8.6  | tt0103064
+12 Monkeys (1995) 8.0  | tt0114746
+Source Code (2011) 7.5  | tt0945513
+Avengers: Endgame (2019) 8.4  | tt4154796
+The Lord of the Rings: The Fellowship of the Ring (2001) 8.9  | tt0120737
+The Lord of the Rings: The Two Towers (2002) 8.8  | tt0167261
+The Lord of the Rings: The Return of the King (2003) 9.0  | tt0167260
+The Hobbit: An Unexpected Journey (2012) 7.8  | tt0903624
+The Hobbit: The Desolation of Smaug (2013) 7.8  | tt1170358
+The Hobbit: The Battle of the Five Armies (2014) 7.4  | tt2310332
+Harry Potter and the Sorcerer's Stone (2001) 7.7  | tt0241527
+Harry Potter and the Chamber of Secrets (2002) 7.5  | tt0295297
+Harry Potter and the Prisoner of Azkaban (2004) 7.9  | tt0304141
+Harry Potter and the Goblet of Fire (2005) 7.7  | tt0330373
+Harry Potter and the Order of the Phoenix (2007) 7.5  | tt0373889
+Harry Potter and the Half-Blood Prince (2009) 7.6  | tt0417741
+Harry Potter and the Deathly Hallows: Part 1 (2010) 7.7  | tt0926084
+Harry Potter and the Deathly Hallows: Part 2 (2011) 8.1  | tt1201607
+Star Wars: Episode I - The Phantom Menace (1999) 6.5  | tt0120915
+Star Wars: Episode II - Attack of the Clones (2002) 6.6  | tt0121765
+Star Wars: Episode III - Revenge of the Sith (2005) 7.7  | tt0121766
+Star Wars: Episode IV - A New Hope (1977) 8.6  | tt0076759
+Star Wars: Episode V - The Empire Strikes Back (1980) 8.7  | tt0080684
+Star Wars: Episode VI - Return of the Jedi (1983) 8.3  | tt0086190
+Saving Private Ryan (1998) 8.6  | tt0120815
+Dunkirk (2017) 7.8  | tt5013056
+Hacksaw Ridge (2016) 8.1  | tt2119532
+Fury (2014) 7.6  | tt2713180
+Inglourious Basterds (2009) 8.4  | tt0361748
+The Pianist (2002) 8.5  | tt0253474
+Schindler's List (1993) 9.0  | tt0108052
+Darkest Hour (2017) 7.4  | tt4555426
+1917 (2019) 8.2  | tt8579674
+All Quiet on the Western Front (2022) 7.8  | tt1016150
+Enemy at the Gates (2001) 7.5  | tt0215750
+Downfall (2004) 8.2  | tt0363163
+Oppenheimer (2023) 8.2  | tt15398776
+Black Hawk Down (2001) 7.7  | tt0265086
+Braveheart (1995) 8.3  | tt0112573
+The Last Samurai (2003) 7.8  | tt0325710
+The Odyssey (2026) 8.4  | tt33764258
+Troy (2004) 7.3  | tt0332452
+Gladiator (2000) 8.5  | tt0172495
+300 (2006) 7.6  | tt0416449
+Ben-Hur (1959) 8.1  | tt0052618
+Spartacus (1960) 7.9  | tt0054331
+Kingdom of Heaven (2005) 7.3  | tt0320661
+Pirates of the Caribbean: The Curse of the Black Pearl (2003) 8.1  | tt0325980
+Raiders of the Lost Ark (1981) 8.4  | tt0082971
+Indiana Jones and the Last Crusade (1989) 8.2  | tt0097576
+Life of Pi (2012) 7.9  | tt0454876
+The Truman Show (1998) 8.2  | tt0120382
+Shrek (2001) 7.9  | tt0126029
+G.O.R.A. (2004) 8.0  | tt0384116
+A.R.O.G (2008) 7.4  | tt1286126
+Vizontele (2001) 8.0  | tt0270053
+Murder on the Orient Express (1974) 7.2  | tt0071877
+Death on the Nile (1978) 7.3  | tt0077413
+The Hangover (2009) 7.7  | tt1119646
+Crazy, Stupid, Love. (2011) 7.4  | tt1570728
+Home Alone (1990) 7.8  | tt0099785
+The Intern (2015) 7.1  | tt2361509
+Forrest Gump (1994) 8.8  | tt0109830
+Rush Hour (1998) 7.1  | tt0120812
+Jumanji (1995) 7.1  | tt0113497
+Amélie (2001) 8.2  | tt0211915
+Shrek 2 (2004) 7.4  | tt0298148
+The Mask (1994) 7.0  | tt0110475
+Jumanji: Welcome to the Jungle (2017) 6.9  | tt2283362
+The Chaos Class (1975) 9.2  | tt0252487
+Tosun Pasha (1976) 8.9  | tt0253828
+The Foster Brothers (1976) 8.8  | tt0253779
+Feyzo, the Polite One (1978) 8.7  | tt0252597
+Saban, Son of Saban (1977) 8.7  | tt0253614
+Happy Days (1978) 8.7  | tt0765833
+The Magician (2006) 7.4  | tt0827503
+Magic Carpet Ride (2005) 7.4  | tt0470883
+Oh Dear (2010) 7.0  | tt1594918

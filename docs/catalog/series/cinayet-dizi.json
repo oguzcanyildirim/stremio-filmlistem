@@ -1,0 +1,100 @@
+{
+ "metas": [
+  {
+   "id": "tt0094525",
+   "type": "series",
+   "name": "Poirot",
+   "poster": "https://images.metahub.space/poster/medium/tt0094525/img",
+   "releaseInfo": "1989",
+   "imdbRating": "8.6"
+  },
+  {
+   "id": "tt3581932",
+   "type": "series",
+   "name": "And Then There Were None",
+   "poster": "https://images.metahub.space/poster/medium/tt3581932/img",
+   "releaseInfo": "2015",
+   "imdbRating": "7.8"
+  },
+  {
+   "id": "tt1734537",
+   "type": "series",
+   "name": "Agatha Christie's Marple",
+   "poster": "https://images.metahub.space/poster/medium/tt1734537/img",
+   "releaseInfo": "2004",
+   "imdbRating": "7.9"
+  },
+  {
+   "id": "tt11691774",
+   "type": "series",
+   "name": "Only Murders in the Building",
+   "poster": "https://images.metahub.space/poster/medium/tt11691774/img",
+   "releaseInfo": "2021",
+   "imdbRating": "8.0"
+  },
+  {
+   "id": "tt1475582",
+   "type": "series",
+   "name": "Sherlock",
+   "poster": "https://images.metahub.space/poster/medium/tt1475582/img",
+   "releaseInfo": "2010",
+   "imdbRating": "9.0"
+  },
+  {
+   "id": "tt1466074",
+   "type": "series",
+   "name": "Columbo",
+   "poster": "https://images.metahub.space/poster/medium/tt1466074/img",
+   "releaseInfo": "1971",
+   "imdbRating": "8.3"
+  },
+  {
+   "id": "tt0312172",
+   "type": "series",
+   "name": "Monk",
+   "poster": "https://images.metahub.space/poster/medium/tt0312172/img",
+   "releaseInfo": "2002",
+   "imdbRating": "8.1"
+  },
+  {
+   "id": "tt0491738",
+   "type": "series",
+   "name": "Psych",
+   "poster": "https://images.metahub.space/poster/medium/tt0491738/img",
+   "releaseInfo": "2006",
+   "imdbRating": "8.4"
+  },
+  {
+   "id": "tt1888075",
+   "type": "series",
+   "name": "Death in Paradise",
+   "poster": "https://images.metahub.space/poster/medium/tt1888075/img",
+   "releaseInfo": "2011",
+   "imdbRating": "7.8"
+  },
+  {
+   "id": "tt0118401",
+   "type": "series",
+   "name": "Midsomer Murders",
+   "poster": "https://images.metahub.space/poster/medium/tt0118401/img",
+   "releaseInfo": "1997",
+   "imdbRating": "7.9"
+  },
+  {
+   "id": "tt2215842",
+   "type": "series",
+   "name": "Father Brown",
+   "poster": "https://images.metahub.space/poster/medium/tt2215842/img",
+   "releaseInfo": "2013",
+   "imdbRating": "7.8"
+  },
+  {
+   "id": "tt14269590",
+   "type": "series",
+   "name": "Poker Face",
+   "poster": "https://images.metahub.space/poster/medium/tt14269590/img",
+   "releaseInfo": "2023",
+   "imdbRating": "7.7"
+  }
+ ]
+}

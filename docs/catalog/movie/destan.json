@@ -1,0 +1,28 @@
+{
+ "metas": [
+  {
+   "id": "tt0057197",
+   "type": "movie",
+   "name": "Jason and the Argonauts",
+   "poster": "https://images.metahub.space/poster/medium/tt0057197/img",
+   "releaseInfo": "1963",
+   "imdbRating": "7.3"
+  },
+  {
+   "id": "tt0190590",
+   "type": "movie",
+   "name": "O Brother, Where Art Thou?",
+   "poster": "https://images.metahub.space/poster/medium/tt0190590/img",
+   "releaseInfo": "2000",
+   "imdbRating": "7.7"
+  },
+  {
+   "id": "tt0093779",
+   "type": "movie",
+   "name": "The Princess Bride",
+   "poster": "https://images.metahub.space/poster/medium/tt0093779/img",
+   "releaseInfo": "1987",
+   "imdbRating": "8.0"
+  }
+ ]
+}

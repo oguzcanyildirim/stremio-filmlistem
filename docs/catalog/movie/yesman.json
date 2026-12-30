@@ -1,0 +1,36 @@
+{
+ "metas": [
+  {
+   "id": "tt0119528",
+   "type": "movie",
+   "name": "Liar Liar",
+   "poster": "https://images.metahub.space/poster/medium/tt0119528/img",
+   "releaseInfo": "1997",
+   "imdbRating": "6.9"
+  },
+  {
+   "id": "tt0315327",
+   "type": "movie",
+   "name": "Bruce Almighty",
+   "poster": "https://images.metahub.space/poster/medium/tt0315327/img",
+   "releaseInfo": "2003",
+   "imdbRating": "6.8"
+  },
+  {
+   "id": "tt0109040",
+   "type": "movie",
+   "name": "Ace Ventura: Pet Detective",
+   "poster": "https://images.metahub.space/poster/medium/tt0109040/img",
+   "releaseInfo": "1994",
+   "imdbRating": "6.9"
+  },
+  {
+   "id": "tt0343660",
+   "type": "movie",
+   "name": "50 First Dates",
+   "poster": "https://images.metahub.space/poster/medium/tt0343660/img",
+   "releaseInfo": "2004",
+   "imdbRating": "6.8"
+  }
+ ]
+}
