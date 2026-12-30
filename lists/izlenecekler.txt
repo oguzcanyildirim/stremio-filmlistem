@@ -34,7 +34,6 @@ O Brother, Where Art Thou? (2000) 7.7  | tt0190590
 The Princess Bride (1987) 8.0  | tt0093779
 
 # == komedi: Keyifli komediler ==
-Free Guy (2021) 7.1  | tt6264654
 Ready Player One (2018) 7.4  | tt1677720
 Galaxy Quest (1999) 7.4  | tt0177789
 Spaceballs (1987) 7.1  | tt0094012
@@ -49,7 +48,6 @@ Knives Out (2019) 7.9  | tt8946378
 The Intouchables (2011) 8.5  | tt1675434
 Monty Python and the Holy Grail (1975) 8.1  | tt0071853
 Life of Brian (1979) 8.0  | tt0079470
-The Secret Life of Walter Mitty (2013) 7.3  | tt0359950
 Scott Pilgrim vs. the World (2010) 7.5  | tt0446029
 The Nice Guys (2016) 7.4  | tt3799694
 Ferris Bueller's Day Off (1986) 7.8  | tt0091042

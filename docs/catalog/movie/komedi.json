@@ -1,14 +1,6 @@
 {
  "metas": [
   {
-   "id": "tt6264654",
-   "type": "movie",
-   "name": "Free Guy",
-   "poster": "https://images.metahub.space/poster/medium/tt6264654/img",
-   "releaseInfo": "2021",
-   "imdbRating": "7.1"
-  },
-  {
    "id": "tt1677720",
    "type": "movie",
    "name": "Ready Player One",
@@ -119,14 +111,6 @@
    "poster": "https://images.metahub.space/poster/medium/tt0079470/img",
    "releaseInfo": "1979",
    "imdbRating": "8.0"
-  },
-  {
-   "id": "tt0359950",
-   "type": "movie",
-   "name": "The Secret Life of Walter Mitty",
-   "poster": "https://images.metahub.space/poster/medium/tt0359950/img",
-   "releaseInfo": "2013",
-   "imdbRating": "7.3"
   },
   {
    "id": "tt0446029",
