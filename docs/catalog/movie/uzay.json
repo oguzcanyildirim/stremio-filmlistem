@@ -31,14 +31,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0086197.jpg",
    "releaseInfo": "1983",
    "imdbRating": "7.8"
-  },
-  {
-   "id": "tt1631867",
-   "type": "movie",
-   "name": "Edge of Tomorrow",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1631867.jpg",
-   "releaseInfo": "2014",
-   "imdbRating": "7.9"
   }
  ]
 }

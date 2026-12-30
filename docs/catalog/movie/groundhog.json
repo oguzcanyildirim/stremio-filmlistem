@@ -25,22 +25,6 @@
    "imdbRating": "7.1"
   },
   {
-   "id": "tt2866360",
-   "type": "movie",
-   "name": "Coherence",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2866360.jpg",
-   "releaseInfo": "2013",
-   "imdbRating": "7.1"
-  },
-  {
-   "id": "tt0289879",
-   "type": "movie",
-   "name": "The Butterfly Effect",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0289879.jpg",
-   "releaseInfo": "2004",
-   "imdbRating": "7.6"
-  },
-  {
    "id": "tt0420223",
    "type": "movie",
    "name": "Stranger Than Fiction",
@@ -63,14 +47,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0103241.jpg",
    "releaseInfo": "1991",
    "imdbRating": "7.0"
-  },
-  {
-   "id": "tt0120601",
-   "type": "movie",
-   "name": "Being John Malkovich",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0120601.jpg",
-   "releaseInfo": "1999",
-   "imdbRating": "7.7"
   },
   {
    "id": "tt0120789",

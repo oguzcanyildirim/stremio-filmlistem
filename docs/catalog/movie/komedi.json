@@ -241,22 +241,6 @@
    "imdbRating": "7.8"
   },
   {
-   "id": "tt1282140",
-   "type": "movie",
-   "name": "Easy A",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1282140.jpg",
-   "releaseInfo": "2010",
-   "imdbRating": "7.0"
-  },
-  {
-   "id": "tt0377092",
-   "type": "movie",
-   "name": "Mean Girls",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0377092.jpg",
-   "releaseInfo": "2004",
-   "imdbRating": "7.1"
-  },
-  {
    "id": "tt0362227",
    "type": "movie",
    "name": "The Terminal",
@@ -359,14 +343,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0114709.jpg",
    "releaseInfo": "1995",
    "imdbRating": "8.3"
-  },
-  {
-   "id": "tt0382932",
-   "type": "movie",
-   "name": "Ratatouille",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0382932.jpg",
-   "releaseInfo": "2007",
-   "imdbRating": "8.1"
   },
   {
    "id": "tt1323594",

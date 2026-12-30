@@ -15,14 +15,6 @@
    "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0190590.jpg",
    "releaseInfo": "2000",
    "imdbRating": "7.7"
-  },
-  {
-   "id": "tt0093779",
-   "type": "movie",
-   "name": "The Princess Bride",
-   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0093779.jpg",
-   "releaseInfo": "1987",
-   "imdbRating": "8.0"
   }
  ]
 }
