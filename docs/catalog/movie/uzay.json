@@ -4,7 +4,7 @@
    "id": "tt0112384",
    "type": "movie",
    "name": "Apollo 13",
-   "poster": "https://images.metahub.space/poster/medium/tt0112384/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0112384.jpg",
    "releaseInfo": "1995",
    "imdbRating": "7.7"
   },
@@ -12,7 +12,7 @@
    "id": "tt4846340",
    "type": "movie",
    "name": "Hidden Figures",
-   "poster": "https://images.metahub.space/poster/medium/tt4846340/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt4846340.jpg",
    "releaseInfo": "2016",
    "imdbRating": "7.8"
   },
@@ -20,7 +20,7 @@
    "id": "tt1213641",
    "type": "movie",
    "name": "First Man",
-   "poster": "https://images.metahub.space/poster/medium/tt1213641/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1213641.jpg",
    "releaseInfo": "2018",
    "imdbRating": "7.3"
   },
@@ -28,7 +28,7 @@
    "id": "tt0086197",
    "type": "movie",
    "name": "The Right Stuff",
-   "poster": "https://images.metahub.space/poster/medium/tt0086197/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0086197.jpg",
    "releaseInfo": "1983",
    "imdbRating": "7.8"
   },
@@ -36,7 +36,7 @@
    "id": "tt0107048",
    "type": "movie",
    "name": "Groundhog Day",
-   "poster": "https://images.metahub.space/poster/medium/tt0107048/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0107048.jpg",
    "releaseInfo": "1993",
    "imdbRating": "8.0"
   },
@@ -44,7 +44,7 @@
    "id": "tt2194499",
    "type": "movie",
    "name": "About Time",
-   "poster": "https://images.metahub.space/poster/medium/tt2194499/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt2194499.jpg",
    "releaseInfo": "2013",
    "imdbRating": "7.8"
   },
@@ -52,7 +52,7 @@
    "id": "tt1631867",
    "type": "movie",
    "name": "Edge of Tomorrow",
-   "poster": "https://images.metahub.space/poster/medium/tt1631867/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1631867.jpg",
    "releaseInfo": "2014",
    "imdbRating": "7.9"
   },
@@ -60,7 +60,7 @@
    "id": "tt9484998",
    "type": "movie",
    "name": "Palm Springs",
-   "poster": "https://images.metahub.space/poster/medium/tt9484998/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt9484998.jpg",
    "releaseInfo": "2020",
    "imdbRating": "7.4"
   },
@@ -68,7 +68,7 @@
    "id": "tt1605783",
    "type": "movie",
    "name": "Midnight in Paris",
-   "poster": "https://images.metahub.space/poster/medium/tt1605783/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt1605783.jpg",
    "releaseInfo": "2011",
    "imdbRating": "7.6"
   }

@@ -10,4 +10,4 @@ Kişisel izleme listesinden üretilen, durağan bir Stremio katalog eklentisi. G
 2. İzlediğin filmi `lists/izlenenler.txt` dosyasına yaz; katalogdan kendiliğinden düşer.
 3. `python3 build.py`, sonra commit ve push. Stremio birkaç dakika içinde yeni listeyi gösterir.
 
-Afiş ve film bilgileri Stremio'nun kendi Cinemeta verisinden gelir; burada yalnızca IMDb kodları tutulur.
+Afişler RPDB'nin ücretsiz ortak anahtarıyla IMDb, Metacritic ve Rotten Tomatoes puanlı gelir; film bilgileri Stremio'nun Cinemeta verisinden gelir; burada yalnızca IMDb kodları tutulur.

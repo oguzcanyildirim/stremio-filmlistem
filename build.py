@@ -12,7 +12,7 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
 OUT = ROOT / "docs"
-POSTER = "https://images.metahub.space/poster/medium/{}/img"
+POSTER = "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/{}.jpg"
 LINE = re.compile(r"^(?P<name>.+?) \((?P<year>\d{4})\) (?P<rating>[\d.]+)(?P<series>\s+\[dizi\])?\s*\|\s*(?P<id>tt\d+)\s*$")
 SECTION = re.compile(r"^#\s*==\s*(?P<code>[a-z0-9-]+):\s*(?P<title>.+?)\s*==\s*$")
 
@@ -76,7 +76,7 @@ def main():
             total += len(metas)
     manifest = {
         "id": "io.github.oguzcanyildirim.filmlistem",
-        "version": "1.0.0",
+        "version": "1.1.0",
         "name": "Film Listem",
         "description": "Kişisel izleme listesi: uzay, zaman yolculuğu, fantastik, savaş, destan, komedi ve cinayet çözme.",
         "resources": ["catalog"],

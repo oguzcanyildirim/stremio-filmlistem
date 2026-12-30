@@ -4,7 +4,7 @@
    "id": "tt0119528",
    "type": "movie",
    "name": "Liar Liar",
-   "poster": "https://images.metahub.space/poster/medium/tt0119528/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0119528.jpg",
    "releaseInfo": "1997",
    "imdbRating": "6.9"
   },
@@ -12,7 +12,7 @@
    "id": "tt0315327",
    "type": "movie",
    "name": "Bruce Almighty",
-   "poster": "https://images.metahub.space/poster/medium/tt0315327/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0315327.jpg",
    "releaseInfo": "2003",
    "imdbRating": "6.8"
   },
@@ -20,7 +20,7 @@
    "id": "tt0109040",
    "type": "movie",
    "name": "Ace Ventura: Pet Detective",
-   "poster": "https://images.metahub.space/poster/medium/tt0109040/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0109040.jpg",
    "releaseInfo": "1994",
    "imdbRating": "6.9"
   },
@@ -28,7 +28,7 @@
    "id": "tt0343660",
    "type": "movie",
    "name": "50 First Dates",
-   "poster": "https://images.metahub.space/poster/medium/tt0343660/img",
+   "poster": "https://api.ratingposterdb.com/t0-free-rpdb/imdb/poster-default/tt0343660.jpg",
    "releaseInfo": "2004",
    "imdbRating": "6.8"
   }
